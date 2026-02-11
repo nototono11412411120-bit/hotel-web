@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Georgia", serif;
+}
+
+.hero {
+position: relative;
+height: 100vh;
+}
+
+html,body{
+background:linear-gradient(to right, #006994, #00b4d8);
+min-height: 100vh;
+margin: 0;
+padding: 0;
+}
+
+.logo { 
+    width:80px; 
+    height: auto; 
+    margin: 30px;
+    position: absolute;
+
+}
+
+.navbar {
+    position: absolute;
+    top: 30px;
+    width: 100%;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0; 
+    margin: 30px;
+    display: flex; 
+    justify-content: center; 
+}
+
+.navbar li a {
+    margin:  30px;
+    font-size: 18px;
+    cursor: pointer; 
+    color: #ffffff;
+    text-decoration: none;
+}
+.navbar li a:hover{
+    color: #000;}
+
+.hero-content {
+    position: absolute;
+    bottom: 80px;
+    width: 100%;
+    text-align: center;
+}
+
+
+.center-form {
+    display: flex;
+    justify-content: center;   /* توسيط أفقي */
+    align-items: center;       /* توسيط عمودي */
+    height: 80vh; 
+    margin-top: -25%             /* يأخذ 80% من ارتفاع الشاشة */
+}
+
+/* تنسيق النموذج */
+.myform {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 25px;
+    border-radius: 12px;
+    width: 320px;
+    backdrop-filter: blur(5px);
+    color: #fff;
+}
+
+.myform input,
+.myform textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0 16px;
+    border-radius: 6px;
+    border: none;
+}
+
+.myform button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+}
+
+.myform select { width: 100%;
+    padding: 8px;
+    margin: 8px 0 16px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px; }
+
+
